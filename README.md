@@ -30,7 +30,7 @@ Make sure GCC is installed on your computer.
 Open the terminal in the project folder and enter:
 
 ```bash
-gcc calculator.c -o calculator
+gcc calculator1.c -o calculator
 ```
 
 ## How to Run
@@ -51,7 +51,7 @@ For Linux/macOS:
 
 The program displays a menu with six options. The user can select an arithmetic operation, enter two numbers and view the result.
 
-Output screenshots are available in the `screenshots` folder.
+Output screenshots are available in the `screenshots pdf'.
 
 ## Team Members
 
